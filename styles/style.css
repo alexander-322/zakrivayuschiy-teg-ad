@@ -248,3 +248,55 @@
 .card__like-button {
   inline-size: 130px;
 }
+
+.save-button {
+  max-inline-size: 100%;
+  margin-block-start: 50px;
+  margin-inline: auto;
+  padding: 17px 20px;
+}
+
+.save-button__icon {
+  flex-shrink: 0;
+  inline-size: 21px;
+  block-size: 21px;
+}
+
+.save-dialog {
+  display: none;
+  inline-size: 353px;
+  max-inline-size: calc(100% - 34px);
+  border: 2px solid #000;
+  padding: 30px;
+  background-color: #fff;
+  color: #000;
+  font-family: var(--font-accent), fantasy;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.save-dialog[open] {
+  display: grid;
+  grid-template-columns: 39px 1fr;
+  align-items: center;
+  gap: 30px 20px;
+}
+
+.save-dialog::backdrop {
+  background-color: rgb(0 0 0 / 0.75);
+}
+
+.save-dialog__icon {
+  inline-size: 39px;
+  block-size: 39px;
+}
+
+.save-dialog__text {
+  text-transform: uppercase;
+}
+
+.save-dialog__button {
+  grid-column: 1 / -1;
+  inline-size: 100%;
+  text-transform: uppercase;
+}
