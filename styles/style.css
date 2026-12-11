@@ -77,10 +77,6 @@
   border-block: 2px solid #000;
 }
 
-.card__picture {
-  display: block;
-}
-
 .card__image {
   display: block;
   inline-size: 100%;
