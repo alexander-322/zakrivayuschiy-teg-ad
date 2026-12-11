@@ -51,3 +51,68 @@
   font-size: clamp(0.875rem, 0.6769rem + 0.8451vw, 1.4375rem);
   line-height: 1;
 }
+
+.main {
+  padding-block-end: 100px;
+}
+
+.card {
+  border: 2px solid #000;
+  background-color: #fff;
+}
+
+.card + .card {
+  margin-block-start: 50px;
+}
+
+.card__title {
+  padding: 4px 10px;
+  font-size: 18px;
+  font-variation-settings: 'wght' var(--font-weight-heading);
+  line-height: 1;
+}
+
+.card__image-container {
+  position: relative;
+  border-block: 2px solid #000;
+}
+
+.card__picture {
+  display: block;
+}
+
+.card__image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.card__content {
+  padding: 25px;
+}
+
+.card__text {
+  font-size: 18px;
+  line-height: 21px;
+}
+
+.card__text + .card__text {
+  margin-block-start: 25px;
+}
+
+.card__actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px;
+  margin-block-start: 25px;
+}
+
+.like-icon {
+  display: block;
+  flex-shrink: 0;
+  inline-size: 39px;
+  block-size: 36px;
+}
